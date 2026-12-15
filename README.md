@@ -59,3 +59,7 @@ The expected outcome is a working web application that helps museum staff manage
 - Advanced analytics and visual reports.
 - Visitor feedback collection.
 - AI-based visitor engagement insights.
+
+## Project Status
+
+Currently in the planning and initial setup phase.git checkout feature/capstone-readme
